@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Soccer Hopper – Privacy Policy</title>
+    <meta name="description" content="Privacy policy for Soccer Hopper, an offline arcade soccer game for Android by Joel Cassel.">
+    <meta name="theme-color" content="#17693a">
+    <link rel="canonical" href="https://joel-cassel-web-developer.com/soccer-hopper/privacy-policy/">
+    <link rel="icon" href="data:,">
+    <style>
+        /* All styles for this page live here. Nothing is shared with the rest of the site. */
+        :root {
+            --ink: #1b231e;
+            --muted: #4d5a52;
+            --green: #17693a;
+            --green-dark: #0e4726;
+            --green-tint: #f1f8f3;
+            --line: #d5e3d9;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+        body {
+            margin: 0;
+            background: #fff;
+            color: var(--ink);
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-size: 1.0625rem;
+            line-height: 1.7;
+            overflow-wrap: break-word;
+        }
+
+        /* Mown-grass stripes */
+        body::before {
+            content: "";
+            display: block;
+            height: 10px;
+            background: repeating-linear-gradient(90deg, #17693a 0 48px, #218249 48px 96px);
+        }
+
+        .wrap {
+            max-width: 46rem;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        a {
+            color: var(--green);
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 0.18em;
+        }
+        a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
+        a:focus-visible {
+            outline: 3px solid var(--green);
+            outline-offset: 3px;
+            border-radius: 2px;
+        }
+
+        .skip {
+            position: absolute;
+            left: -999rem;
+            top: 1rem;
+            padding: 0.5rem 1rem;
+            background: #fff;
+        }
+        .skip:focus { left: 1rem; }
+
+        header.wrap { padding-top: 2.5rem; }
+
+        h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 1.5rem + 2.4vw, 2.875rem);
+            letter-spacing: -0.02em;
+        }
+        h1 span { display: block; color: var(--green); }
+
+        .dates {
+            margin: 1.25rem 0 0;
+            color: var(--muted);
+            font-size: 1rem;
+        }
+        .dates div { display: flex; flex-wrap: wrap; gap: 0 0.4rem; }
+        .dates dt { font-weight: 600; }
+        .dates dd { margin: 0; }
+
+        .summary {
+            margin: 2rem 0 0;
+            padding: 1.25rem;
+            background: var(--green-tint);
+            border-radius: 10px;
+        }
+        .summary h2 { margin: 0 0 0.5rem; font-size: 1.125rem; }
+        .summary p { margin: 0; }
+
+        nav { margin: 2rem 0 0; }
+        nav h2 { margin: 0 0 0.5rem; font-size: 1.125rem; }
+        nav ol { margin: 0; padding-left: 1.75rem; }
+        nav li { padding: 0.25rem 0; }
+        nav li::marker { color: var(--muted); }
+
+        main section {
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--line);
+        }
+        main h2 {
+            margin: 0 0 0.75rem;
+            font-size: 1.5rem;
+            letter-spacing: -0.01em;
+            color: var(--green-dark);
+        }
+        main h3 { margin: 1.75rem 0 0.4rem; font-size: 1.125rem; }
+        main p { margin: 0 0 1rem; }
+        main ul, main section ol { margin: 0 0 1rem; padding-left: 1.5rem; }
+        main li { margin-bottom: 0.4rem; }
+        main li::marker { color: var(--green); }
+        main section > :last-child { margin-bottom: 0; }
+
+        main:focus { outline: none; }
+
+        address { font-style: normal; }
+
+        footer.wrap {
+            margin: 3.5rem auto 0;
+            padding-top: 1.5rem;
+            padding-bottom: 2rem;
+            border-top: 3px solid var(--green);
+            color: var(--muted);
+            font-size: 1rem;
+        }
+        footer p { margin: 0; }
+
+        @media (min-width: 40rem) {
+            header.wrap { padding-top: 4rem; }
+            .summary { padding: 1.5rem 1.75rem; }
+            nav ol { columns: 2; column-gap: 2.5rem; }
+            nav li { break-inside: avoid; }
+        }
+
+        @media print {
+            body::before, nav, .skip { display: none; }
+            body { font-size: 11pt; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#policy">Skip to the policy</a>
+
+    <header class="wrap">
+        <h1><span>Soccer Hopper</span> Privacy Policy</h1>
+        <dl class="dates">
+            <div><dt>Effective date:</dt><dd><time datetime="2026-12-23">December 23, 2026</time></dd></div>
+            <div><dt>Last updated:</dt><dd><time datetime="2026-12-23">December 23, 2026</time></dd></div>
+        </dl>
+
+        <div class="summary">
+            <h2>In short</h2>
+            <p>Soccer Hopper is a paid game that plays fully offline. It has no ads, no accounts and no in-app purchases, and it is not designed to collect personal information about you or track you. Your game settings may be saved on your own device. Google Play handles your purchase separately.</p>
+        </div>
+
+        <nav aria-labelledby="contents">
+            <h2 id="contents">Contents</h2>
+            <ol>
+                <li><a href="#introduction">Introduction and scope</a></li>
+                <li><a href="#information-we-collect">Information we collect</a></li>
+                <li><a href="#how-information-is-used">How information is used</a></li>
+                <li><a href="#local-data-storage">Local data storage</a></li>
+                <li><a href="#third-party-services">Third-party services and Google Play</a></li>
+                <li><a href="#advertising-and-analytics">Advertising and analytics</a></li>
+                <li><a href="#sharing-and-disclosure">Data sharing and disclosure</a></li>
+                <li><a href="#data-security">Data security</a></li>
+                <li><a href="#childrens-privacy">Children’s privacy</a></li>
+                <li><a href="#retention-and-deletion">Data retention and deletion</a></li>
+                <li><a href="#changes">Changes to this privacy policy</a></li>
+                <li><a href="#contact">Contact information</a></li>
+            </ol>
+        </nav>
+    </header>
+
+    <main class="wrap" id="policy" tabindex="-1">
+        <section id="introduction">
+            <h2>1. Introduction and scope</h2>
+            <p>This privacy policy explains how information is handled in connection with Soccer Hopper (the “game”), an arcade soccer game for Android developed by Joel Cassel (“we,” “us” or “our”) and distributed through the Google Play Store as a one-time paid download.</p>
+            <p>The game can be played fully offline, either alone against computer-controlled opponents or with others in local multiplayer. It has no online multiplayer.</p>
+            <p>This policy covers the game, emails you send us for support, and this privacy policy web page. It does not cover the practices of Google or other companies, which have their own privacy policies.</p>
+        </section>
+
+        <section id="information-we-collect">
+            <h2>2. Information we collect</h2>
+            <p>What is processed, and by whom, depends on where the information comes from.</p>
+
+            <h3>Information processed by the game</h3>
+            <p>The game is not designed to collect personal information or send it to us. In particular:</p>
+            <ul>
+                <li>It does not require an account or registration.</li>
+                <li>It is not designed to collect your name, email address, contacts or location.</li>
+                <li>It does not include social media integrations.</li>
+                <li>It is not designed to track you.</li>
+            </ul>
+            <p>The game may save preferences or settings on your device, as described in <a href="#local-data-storage">Local data storage</a>.</p>
+
+            <h3>Information you choose to send us</h3>
+            <p>If you email us, we receive your email address, any name attached to your email account, and whatever you include in your message or attachments. Emailing us is optional. Please don’t include sensitive information that we don’t need to help you.</p>
+
+            <h3>Information processed independently by others</h3>
+            <p>Google Play processes information when you buy, download or update the game. Our website hosting provider may process technical information when you visit this page. Both are described in <a href="#third-party-services">Third-party services and Google Play</a>.</p>
+        </section>
+
+        <section id="how-information-is-used">
+            <h2>3. How information is used</h2>
+            <ul>
+                <li><strong>Game preferences and settings</strong> are used on your device to run the game the way you left it.</li>
+                <li><strong>Support emails</strong> are used to read and answer your message, and to look into and fix problems you report.</li>
+            </ul>
+            <p>We do not use this information for advertising or to build profiles of players.</p>
+        </section>
+
+        <section id="local-data-storage">
+            <h2>4. Local data storage</h2>
+            <p>The game may store preferences or settings locally on your device. This data is used by the game itself, and the game is not designed to send it to us.</p>
+            <p>Android has its own backup feature. Depending on your device and its settings, Android may include app data in a backup linked to your Google Account. Google provides that feature, and we do not receive those backups. You can manage backups in your device’s settings.</p>
+            <p>You can remove locally stored game data at any time. See <a href="#retention-and-deletion">Data retention and deletion</a> for the steps.</p>
+        </section>
+
+        <section id="third-party-services">
+            <h2>5. Third-party services and Google Play</h2>
+
+            <h3>Google Play</h3>
+            <p>Soccer Hopper is sold and delivered through Google Play. Google handles your purchase, payment, download, updates and refunds independently of the game. In doing so, Google may process information such as your Google Account details, payment information, and device information under its own privacy policy. We do not receive your full payment card details.</p>
+            <p>Google Play may also give developers information about their apps, such as order records, install statistics, ratings and reviews, and crash or performance reports. Google collects this information through its own services, subject to its policies and your settings.</p>
+            <p>Read the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> to learn how Google handles information.</p>
+
+            <h3>Website hosting</h3>
+            <p>This page is hosted by Netlify and is separate from the game. Like most web hosts, Netlify may process technical information, such as your IP address, browser type and the time of your request, to deliver and protect the website. This page does not set cookies or use analytics, advertising or tracking scripts. See the <a href="https://www.netlify.com/privacy/">Netlify Privacy Statement</a>.</p>
+
+            <h3>Email</h3>
+            <p>Our support address is a Gmail account, so messages you send us are also processed by Google as our email provider, and by your own email provider.</p>
+        </section>
+
+        <section id="advertising-and-analytics">
+            <h2>6. Advertising and analytics</h2>
+            <p>Soccer Hopper does not show advertisements and does not offer in-app purchases or subscriptions. The game is not designed to track you or to collect analytics about how you play.</p>
+            <p>Statistics that Google Play produces through its own services are separate from the game and are described in <a href="#third-party-services">Third-party services and Google Play</a>.</p>
+        </section>
+
+        <section id="sharing-and-disclosure">
+            <h2>7. Data sharing and disclosure</h2>
+            <p>We do not sell personal information. The game is not designed to share personal information with us or with third parties.</p>
+            <p>We do not share the contents of support emails with others, except:</p>
+            <ul>
+                <li>with the email providers that carry and store the messages;</li>
+                <li>when you ask us to or agree to it; or</li>
+                <li>when the law requires it, or when it is reasonably necessary to protect someone’s rights or safety.</li>
+            </ul>
+        </section>
+
+        <section id="data-security">
+            <h2>8. Data security</h2>
+            <p>Because the game is not designed to collect personal information or send it to us, we do not keep a database of player information. Game data stored on your device is protected by your device’s own security, so we recommend using a screen lock and keeping Android up to date.</p>
+            <p>We use support emails only for the purposes described in this policy and limit access to those who need it to respond. This web page is delivered over an encrypted HTTPS connection.</p>
+            <p>No method of storing or sending information is completely secure, and we cannot guarantee absolute security.</p>
+        </section>
+
+        <section id="childrens-privacy">
+            <h2>9. Children’s privacy</h2>
+            <p>The game is not designed to collect personal information from anyone, including children. It does not require an account, show advertisements or offer online multiplayer.</p>
+            <p>Children should ask a parent or guardian before emailing us. If you believe a child has sent us personal information, contact us at <a href="mailto:jacassel316@gmail.com">jacassel316@gmail.com</a> and we will delete it, unless the law requires us to keep it.</p>
+        </section>
+
+        <section id="retention-and-deletion">
+            <h2>10. Data retention and deletion</h2>
+
+            <h3>Game data on your device</h3>
+            <p>Locally stored game data stays on your device until you remove it. You can do that in either of two ways:</p>
+            <ul>
+                <li><strong>Clear the game’s data.</strong> Open Android <strong>Settings</strong>, go to <strong>Apps</strong>, choose <strong>Soccer Hopper</strong>, then <strong>Storage</strong> (or <strong>Storage &amp; cache</strong>), and select <strong>Clear storage</strong> or <strong>Clear data</strong>. This resets the game.</li>
+                <li><strong>Uninstall the game.</strong> This removes the game and its locally stored data from your device.</li>
+            </ul>
+            <p>Menu names can vary by device and Android version. If Android backup is turned on, a copy may remain in your Google Account backup and could be restored if you reinstall the game. You can manage or delete backups through your device or Google Account settings.</p>
+
+            <h3>Support emails</h3>
+            <p>We keep support emails for as long as reasonably needed to answer you, resolve the issue and meet any legal obligations. To ask us to delete your messages, email <a href="mailto:jacassel316@gmail.com">jacassel316@gmail.com</a>. We will delete them unless the law requires us to keep them.</p>
+
+            <h3>Information held by Google or Netlify</h3>
+            <p>Google and Netlify keep information under their own policies. The game has no user accounts, so there is no Soccer Hopper account to delete.</p>
+        </section>
+
+        <section id="changes">
+            <h2>11. Changes to this privacy policy</h2>
+            <p>We may update this policy if the game, our practices or legal requirements change. We will post the new version on this page and change the “Last updated” date at the top. If a future version of the game handles personal information differently, we will update this policy to describe it.</p>
+        </section>
+
+        <section id="contact">
+            <h2>12. Contact information</h2>
+            <p>If you have a question or request about this policy or your privacy, contact:</p>
+            <address>
+                <strong>Joel Cassel</strong><br>
+                Developer of Soccer Hopper<br>
+                <a href="mailto:jacassel316@gmail.com">jacassel316@gmail.com</a>
+            </address>
+        </section>
+    </main>
+
+    <footer class="wrap">
+        <p>© <span id="year">2026</span> Joel Cassel</p>
+    </footer>
+
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
